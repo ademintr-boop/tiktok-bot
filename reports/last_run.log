@@ -1,21 +1,17 @@
 Статистика обновлена: 0 видео, подписчиков 0
-Тема: ночная смена
-Сценарий: Третья чашка
+Тема: заброшенные места
+Сценарий: Последняя в очереди на карусель
 Озвучка…
-edge-tts ru-RU-SvetlanaNeural: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-edge-tts ru-RU-SvetlanaNeural: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-edge-tts ru-RU-SvetlanaNeural: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-Озвучка: запасной голос Google (gTTS)
-Нет таймингов слов — оцениваю по длине
+Озвучка: edge-tts ru-RU-SvetlanaNeural
 Фоновые ролики…
 Рендер MP4…
-  сцена 1/8: 5.5 c
-  сцена 2/8: 7.9 c
-  сцена 3/8: 6.2 c
-  сцена 4/8: 6.0 c
-  сцена 5/8: 6.0 c
-  сцена 6/8: 6.1 c
-  сцена 7/8: 6.8 c
-  сцена 8/8: 7.7 c
-Готово: /home/runner/work/tiktok-bot/tiktok-bot/out/20261207-195220/video.mp4 (6.7 МБ, 51 с)
-Видео загружено во «Входящие», publish_id=v_inbox_file~v2.7716652546345814036
+  сцена 1/8: 6.2 c
+  сцена 2/8: 6.8 c
+  сцена 3/8: 8.1 c
+  сцена 4/8: 8.3 c
+  сцена 5/8: 5.8 c
+  сцена 6/8: 7.8 c
+  сцена 7/8: 8.7 c
+  сцена 8/8: 6.5 c
+Готово: /home/runner/work/tiktok-bot/tiktok-bot/out/20261208-043852/video.mp4 (7.0 МБ, 57 с)
+Видео загружено во «Входящие», publish_id=v_inbox_file~v2.7716787417386272788
