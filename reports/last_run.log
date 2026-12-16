@@ -1,18 +1,1 @@
-Статистика обновлена: 0 видео, подписчиков 0
-Тема: деревня и лес
-Сценарий: Не говори спасибо
-Озвучка…
-edge-tts ru-RU-SvetlanaNeural: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-Озвучка: edge-tts ru-RU-SvetlanaNeural
-Фоновые ролики…
-Рендер MP4…
-  сцена 1/8: 6.7 c
-  сцена 2/8: 8.1 c
-  сцена 3/8: 6.5 c
-  сцена 4/8: 5.8 c
-  сцена 5/8: 5.5 c
-  сцена 6/8: 8.3 c
-  сцена 7/8: 5.9 c
-  сцена 8/8: 9.0 c
-Готово: /home/runner/work/tiktok-bot/tiktok-bot/out/20261216-172322/video.mp4 (6.1 МБ, 55 с)
-Видео загружено во «Входящие», publish_id=v_inbox_file~v2.7719952728743512084
+Дневной лимит публикаций достигнут — пропускаю
