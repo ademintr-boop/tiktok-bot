@@ -1,20 +1,20 @@
 Статистика обновлена: 0 видео, подписчиков 0
-Тема: заброшенные места
-Сценарий: Дорожка в пыли
-Озвучка…
-edge-tts ru-RU-SvetlanaNeural: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-edge-tts ru-RU-SvetlanaNeural: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-edge-tts ru-RU-SvetlanaNeural: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-Озвучка: запасной голос Google (gTTS)
-Нет таймингов слов — оцениваю по длине
-Фоновые ролики…
-Рендер MP4…
-  сцена 1/7: 5.4 c
-  сцена 2/7: 5.6 c
-  сцена 3/7: 5.0 c
-  сцена 4/7: 6.4 c
-  сцена 5/7: 5.1 c
-  сцена 6/7: 4.6 c
-  сцена 7/7: 7.7 c
-Готово: /home/runner/work/tiktok-bot/tiktok-bot/out/20261220-193700/video.mp4 (5.0 МБ, 39 с)
-Видео загружено во «Входящие», publish_id=v_inbox_file~v2.7721472375174416404
+Тема: странные соседи
+Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiF8HYmJe1wbotZuBxZNX"}
+Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiF8HZFpRkfbNALkAVyKU"}
+Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiF8HZhbv6zXe7RsVC3rP"}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/tiktok-bot/tiktok-bot/bot/main.py", line 177, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/tiktok-bot/tiktok-bot/bot/main.py", line 148, in main
+    return cmd_run()
+           ^^^^^^^^^
+  File "/home/runner/work/tiktok-bot/tiktok-bot/bot/main.py", line 82, in cmd_run
+    story = story_mod.generate_story(cfg, topic, analytics.insights(history), [h["title"] for h in history])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tiktok-bot/tiktok-bot/bot/story.py", line 121, in generate_story
+    raise RuntimeError(last_err)
+RuntimeError: Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiF8HZhbv6zXe7RsVC3rP"}
