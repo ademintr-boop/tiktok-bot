@@ -1,8 +1,8 @@
 Статистика обновлена: 0 видео, подписчиков 0
-Тема: звонки и сообщения с неизвестных номеров
-Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiFgYnwECnLErp4qG1XK6"}
-Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiFgYoRzuJkwVGVZybZPT"}
-Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiFgYosYRBpNQiHuyoojq"}
+Тема: ночная смена
+Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGuco8GmozUK4F3g4qFs"}
+Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGucoXaRxSCdF9ZfEuFw"}
+Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGucotfHSdXCQX8yL6x5"}
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
   File "<frozen runpy>", line 88, in _run_code
@@ -17,4 +17,4 @@ Traceback (most recent call last):
             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/tiktok-bot/tiktok-bot/bot/story.py", line 121, in generate_story
     raise RuntimeError(last_err)
-RuntimeError: Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiFgYosYRBpNQiHuyoojq"}
+RuntimeError: Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGucotfHSdXCQX8yL6x5"}
